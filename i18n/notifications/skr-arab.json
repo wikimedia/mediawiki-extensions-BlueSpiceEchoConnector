@@ -1,0 +1,39 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-notifications-addaccount": "ورتن آلا \"$1\" بݨایا ڳئے۔",
+	"bs-notifications-email-addaccount-subject": "ورتن آلا \"$2\" {{GENDER:$1|بݨایا ڳئے}}",
+	"bs-notifications-email-addaccount-body": "{{GENDER:$1|ورتن آلا}} $2 بݨایا ڳیا۔\n\nتساں ہیٹھ ݙتے لنک تے ونڄ تے {{GENDER:$1|اوندا}} ورتن آلے دا صفحہ ݙیکھ سڳدے ہو",
+	"bs-notifications-web-addaccount-body": "{{GENDER:$1|ورتن آلا}} $2 بݨایا ڳئے۔",
+	"bs-notifications-addaccout-performer": "{{GENDER:$1|بݨاوݨ آلا}}: $1",
+	"bs-notifications-addaccount-performer": "{{GENDER:$1|بݨاوݨ آلا}}: $1",
+	"bs-notifications-registeruser": "ورتن آلے \"$1\" کھاتہ بݨائے۔",
+	"bs-notifications-email-registeruser-subject": "{{GENDER:$1|ورتن آلے}} \"$2\" کھاتہ {{GENDER:$1|بݨائے}}",
+	"bs-notifications-email-registeruser-body": "{{GENDER:$1|ورتن آلے}} $2 کھاتہ {{GENDER:$1|بݨائے}}۔ تساں ہیٹھ ݙتے لنک تے ونڄ تے {{GENDER:$1|اوندا}} ورتن آلے دا صفحہ ݙیکھ سڳدے ہو",
+	"bs-notifications-web-registeruser-body": "{{GENDER:$1|ورتن آلے}} $2 کھاتہ {{GENDER:$1|بݨائے}}۔",
+	"bs-notifications-edit": "صفحہ \"$1\" بدلیا ڳئے",
+	"bs-notifications-edit-bundle": "صفحہ \"$2\" {{PLURAL:$1|$1 واری|$1 واریاں}} بدلیا ڳئے",
+	"bs-notifications-email-edit-subject": "صفحہ \"$1\" $3 ولوں $4 {{GENDER:$2|سودھیا}} ڳیا",
+	"bs-notifications-email-edit-body": "صفحہ \"$1\" $4 ولوں $5 {{GENDER:$2|سودھیا}} ڳیا۔ تبصرہ: $3",
+	"bs-notifications-web-edit-body": "صفحہ \"$1\" $3 {{GENDER:$2|سودھیا}}۔",
+	"bs-notifications-create": "صفحہ \"$1\" بݨایا ڳئے",
+	"bs-notifications-email-create-subject": "صفحہ \"$1\" $3 {{GENDER:$2|بݨایا}} $4",
+	"bs-notifications-email-create-body": "صفحہ \"$1\" $3 {{GENDER:$2|بݨایا}} $5۔ تبصرہ: $4 تساں ہیٹھ ݙتے لنک تے ونڄ تے صفحہ ݙیکھ سڳدے وے",
+	"bs-notifications-web-create-body": "صفحہ \"$1\" $3 {{GENDER:$2|بݨایا}}۔",
+	"bs-notifications-delete": "صفحہ \"$1\" مٹایا ڳئے",
+	"bs-notifications-email-delete-subject": "صفحہ \"$1\" $3 {{GENDER:$2|مٹایا}} $4",
+	"bs-notifications-email-delete-body": "صفحہ \"$1\" $3 {{GENDER:$2|مٹایا}} $5۔ ایندی وجہ ایہ ہئی: $4",
+	"bs-notifications-web-delete-body": "صفحہ \"$1\" $3 {{GENDER:$2|مٹایا}}۔",
+	"bs-notifications-move": "صفحہ \"$1\" چایا ڳئے",
+	"bs-notifications-email-move-subject": "صفحہ \"$1\" $4 {{GENDER:$2|چایا}} $5 \"$3\" تے",
+	"bs-notifications-email-move-body": "صفحہ \"$1\" $4 {{GENDER:$2|چایا}} \"$3\" تے $6۔ وجہ ایہ ہئی: $5 تساں ہیٹھ ݙتے لنک تے ونڄ تے صفحہ ݙیکھ سڳدے وے",
+	"bs-notifications-web-move-body": "صفحہ \"$1\" $4 {{GENDER:$2|چایا}} \"$3\" تے",
+	"bs-notifications-edit-difflink-label": "فرق ݙیکھو",
+	"bs-notifications-htmlmail-greeting": "{{GENDER:$1|سلام}} $1",
+	"bs-notifications-htmlmail-sender-info": "$1 اطلاع نظام",
+	"bs-notifications-mail-additional-links-label": "اضافی لنک",
+	"bs-notifications-echo-param-timestamp": "{{#time: j F|@$1}} کوں {{#time: h:i a|@$1}} ویلے"
+}

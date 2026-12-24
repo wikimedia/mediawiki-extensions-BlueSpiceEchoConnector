@@ -1,8 +1,19 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"echo-category-title-bs-page-create-cat": "ورقہ سازی"
+	"bs-echoconnector-extension-description": "BlueSpice کوں Echo نال جوڑیندی ہے",
+	"echo-category-title-bs-admin-cat": "انتظامی کماں",
+	"echo-pref-tooltip-bs-admin-cat": "جݙاں نواں ورتݨ آلے دا کھاتہ بݨے تاں میکوں اطلاع ݙیوو",
+	"echo-pref-tooltip-bs-page-actions-cat": "جݙاں کوئی میݙے نگرانی آلے صفحے وچ تبدیلی کرے، اونکوں ٻئی جاہ تے گھن ونڄے یا مٹا ݙیوے تاں میکوں اطلاع ݙیوو",
+	"echo-pref-tooltip-bs-page-create-cat": "جݙاں نواں صفحہ بݨے تاں میکوں اطلاع ݙیوو",
+	"echo-category-title-bs-page-actions-cat": "نگرانی فہرست آلے صفحیاں تے کارروائیاں",
+	"echo-category-title-bs-page-create-cat": "ورقہ سازی",
+	"prefs-namespace-notifications": "ناں اسپیس دے واقعات بارے اطلاعاں",
+	"prefs-category-notifications": "زمراں بارے اطلاعاں",
+	"echo-category-title-bs-namespace-category-notify-cat": "رکنیت آلے ناں تھاواں تے زمریاں وچ تبدیلیاں",
+	"bs-echoconnector-personalurl-notifications": "اطلاعاں ($1)"
 }
